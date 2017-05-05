@@ -12,6 +12,7 @@ Here is some random notes of programming it...
 24 23 22 21 20 19 18 17 16 15 14 13
  1  2  3  4  5  6  7  8  9 10 11 12
 ```
+* ws2801_control is set up that it doesn't render the frame until it receives the `244` byte
  
 * software is running ws2801_control.ino on an arduino, which is connected to the poorly named rasperry pi clone, the [C.H.I.P](https://docs.getchip.com). 
 * so to program it, ssh into the chip with `ssh root@chip.local`, password is the default `chip`
